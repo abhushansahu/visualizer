@@ -1,15 +1,62 @@
-<!-- sample from https://particles.matteobruni.it/#mask -->
-<!-- tsParticles container -->
-<div id="tsparticles"></div>
-<!-- https://github.com/matteobruni/tsparticles -->
-<div class="github">
-  <a class="btn btn-link" href="https://github.com/matteobruni/tsparticles" title="Find more info on GitHub">
-    <img class="img-fluid" id="gh-mark" src="https://cdn.matteobruni.it/images/particles/GitHub-Mark-120px-plus.png" alt="">
-    <span id="gh-project">Made with tsParticles</span>
-  </a>
-  <div>
-    <a class="github-button" href="https://github.com/matteobruni/tsparticles" data-icon="octicon-star" data-show-count="true" aria-label="Star matteobruni/tsparticles on GitHub">Star</a>
-    <a class="github-button" href="https://github.com/matteobruni/tsparticles/fork" data-icon="octicon-repo-forked" data-show-count="true" aria-label="Fork matteobruni/tsparticles on GitHub">Fork</a>
-  </div>
-</div>
-<script async="" defer="" src="https://buttons.github.io/buttons.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualizer</title>
+  <link rel="stylesheet" href="main.css">
+  <style>
+    body {
+      background: #000;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      color: #aaa;
+      margin-bottom: 2rem;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: min(320px, 90vw);
+    }
+
+    nav a {
+      display: block;
+      padding: 1rem 1.25rem;
+      border: 1px solid #444;
+      border-radius: 8px;
+      color: #fff;
+      text-decoration: none;
+      text-align: center;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    nav a:hover {
+      border-color: #888;
+      background: #111;
+    }
+  </style>
+</head>
+<body>
+  <h1>Visualizer</h1>
+  <p>Pick a visualization for your extra screen</p>
+  <nav>
+    <a href="fractal.html">Fractal</a>
+    <a href="pebbles.html">Pebbles</a>
+    <a href="deer.html">Deer</a>
+  </nav>
+</body>
+</html>
